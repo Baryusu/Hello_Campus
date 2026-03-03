@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Hello Campus</string>
+    <string name="department">Department of Computer, Information Sciences, and Mathematics</string>
+    <string name="person">Ms. Angie M. Ceniza-Canillo, Ph.D.</string>
+    <string name="button_desc">Click Here</string>
+</resources>
